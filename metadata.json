@@ -1,0 +1,6 @@
+{
+  "name": "Zestwell — Citrus Season",
+  "description": "A first-person 3D curved art-print gallery and shop featuring nine gouache citrus and botanical prints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
